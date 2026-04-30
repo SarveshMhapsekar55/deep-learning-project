@@ -31,3 +31,4 @@ MNIST dataset (handwritten digits 0–9)
 ## Conclusion
 
 Successfully implemented a deep learning model for image classification.
+Model achieved ~97% accuracy on MNIST dataset
